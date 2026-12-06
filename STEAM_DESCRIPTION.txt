@@ -12,6 +12,7 @@ It adds a collection of practical Eden and Zeus modules for faster mission setup
 [*] Add base medic healing actions to synced objects
 [*] Turn individual AI or whole groups stationary
 [*] Apply ambient animations, switchMove, and playMove animations
+[*] Prevent Simple Civilian Behaviour from overriding synced animation units
 [*] Preview supported animations in Eden
 [*] Disable Eden animation preview per module when needed
 [*] Add ACE Arsenal actions to objects

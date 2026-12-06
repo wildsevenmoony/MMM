@@ -1,5 +1,5 @@
 [h1][b]Moony's Magnificent Modules[/b] - Update DD.MM.YYYY[/h1]
-Version: 1.6.1.5
+Version: 1.6.2.0
 
 [h2]Added[/h2]
 [list]
@@ -25,6 +25,7 @@ Version: 1.6.1.5
 [*] Mobile HQ modules can choose whether the MHQ starts deployed
 [*] Animation modules can disable Eden preview when preview movement would disturb placement
 [*] SwitchMove and PlayMove animation handling was improved for multiplayer
+[*] SwitchMove, PlayMove and Ambient Animation MP now prevent Simple Civilian Behaviour from overriding synced units
 [*] Respawn timer defaults and limits were refined for live Zeus use
 [*] Animation, ACE Arsenal, ZEN Intel, Mobile HQ and wreck module attribute dialogs now use clearer subcategory sections
 [/list]

@@ -14,6 +14,7 @@ The mod was built for the groups I play with, so some behavior and wording is in
 - AI and ambience tools:
   - Turn individual AI or whole groups stationary.
   - Apply `ambientAnim`, `switchMove`, or `playMove` animations.
+  - Automatically opt synced units out of Simple Civilian Behaviour during the mission when that mod is loaded.
   - Preview supported animations in Eden.
   - Disable Eden animation preview per module when an animation would move the unit while editing.
   - Use custom animation class names where supported.
