@@ -10,7 +10,7 @@ The mod was built for the groups I play with, so some behavior and wording is in
 - Zeus modules and ZEN integration for live mission control.
 - ACE medical helpers:
   - Apply configurable ACE damage to synced units.
-  - Add a base medic healing action to synced objects.
+  - Add a Base Medic to synced targets. Full Heal is the default; Full Treatment bandages and stitches wounds, treats fractures, and treats eligible chest injuries when KAT is loaded.
 - AI and ambience tools:
   - Turn individual AI or whole groups stationary.
   - Apply `ambientAnim`, `switchMove`, or `playMove` animations.
@@ -66,6 +66,12 @@ Some functionality depends on ACE medical, ACE interactions, or ZEN module behav
 In Eden, look for the modules under `Moony's Magnificent Modules`. Place a module, configure its attributes, and synchronize it to the relevant units, vehicles, or objects.
 
 In Zeus, the ZEN modules expose the same kind of utility for live mission management. This is especially useful for quickly adjusting AI behavior, applying medical states, randomizing units, or handling vehicles during an active operation.
+
+The Eden Base Medic module has a **Treatment Mode** option. Drop the Zeus Base Medic module on a living unit to create a medic or update its existing mode. The dialog starts with the current mode, and switching modes does not duplicate the self and area actions.
+
+**Full Treatment** does not wake the patient, administer medication or fluids, or reset pain, blood pressure, blood volume, pulse, or SpO2. ACE and KAT continue to simulate those values normally after treatment. **Full Heal** still uses ACE's full heal, including KAT's full-heal hooks when loaded.
+
+Ordinary ACE fractures are splinted, so mobility restrictions still follow your ACE settings. With KAT advanced fractures, Full Treatment completes the reduction without the usual pain or sedation effects.
 
 The Set Respawn Time Zeus module targets the player it is placed on. If it is not placed on a player, it opens an owner-style selector for sides, groups, and players. The timer can be applied only to the current respawn instance, or kept after future respawns.
 

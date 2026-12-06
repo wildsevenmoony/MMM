@@ -1,5 +1,5 @@
 [h1][b]Moony's Magnificent Modules[/b] - Update DD.MM.YYYY[/h1]
-Version: 1.6.2.0
+Version: 1.6.2.2
 
 [h2]Added[/h2]
 [list]
@@ -12,6 +12,7 @@ Version: 1.6.2.0
 [*] Module to add MMA Zeus self-action eligibility when MMA is loaded
 [*] MMA gear randomization preset support in randomization modules
 [*] ZEN Intel Eden module that mirrors Zeus Enhanced's intel behavior for preplaced objects
+[*] Base Medic Full Treatment mode treats wounds, ACE and KAT fractures, and KAT chest injuries without resetting vitals; Zeus can switch existing medics between modes.
 [/list]
 
 [h2]Removed[/h2]

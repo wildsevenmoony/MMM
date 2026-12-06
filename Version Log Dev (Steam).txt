@@ -1,3 +1,14 @@
+[h1][b]Moony's Magnificent Modules[/b] - Update DD.MM.YYYY[/h1]
+Version: 1.6.2.2
+
+[h2]Added[/h2]
+[list]
+[*] Base Medic Full Treatment mode treats wounds, ACE and KAT fractures, and KAT chest injuries without resetting vitals; Full Heal remains the default.
+[*] Zeus Base Medic dialog that shows the existing mode and lets Zeus switch it without duplicating actions.
+[/list]
+
+[hr][/hr]
+
 [h1][b]Moony's Magnificent Modules[/b] - Update 28.11.2026[/h1]
 Version: 1.6.2.0
 

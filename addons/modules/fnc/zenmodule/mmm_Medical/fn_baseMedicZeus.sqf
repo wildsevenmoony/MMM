@@ -1,6 +1,6 @@
 /*
  * Author: Moony
- * Adds the base medic action to the unit under the Zeus cursor.
+ * Opens a dialog to create or update a Base Medic on the unit under the Zeus cursor.
  *
  * Arguments:
  * 0: Module position <ARRAY>
@@ -25,9 +25,28 @@ params [
 #include "..\checks\fn_placeOnUnit.hpp"
 #include "..\checks\fn_isAlive.hpp"
 
-private _condition = _objectUnderCursor getVariable [QGVAR(baseMedic), false];
+private _mode = _objectUnderCursor getVariable [QGVAR(baseMedicTreatmentMode), 0];
+private _modeNames = ["Full Heal", "Full Treatment"];
 
-if (_condition) exitWith {[objNull, "UNIT IS ALREADY A BASE MEDIC"] call BIS_fnc_showCuratorFeedbackMessage;};
+[
+	"Base Medic",
+	[
+		[
+			"COMBO",
+			["Treatment Mode", "Full Heal restores the patient completely. Full Treatment treats wounds and fractures without resetting vitals or waking the patient."],
+			[[0, 1], _modeNames, parseNumber (_mode isEqualTo 1)],
+			false
+		]
+	],
+	{
+		params ["_dialogValues", "_objectUnderCursor"];
+		#include "..\checks\fn_isAlive.hpp"
 
-[_objectUnderCursor] call EFUNC(modules,baseMedic);
-[objNull, "BASE MEDIC ADDED"] call BIS_fnc_showCuratorFeedbackMessage;
+		_dialogValues params ["_mode"];
+		[QGVAR(baseMedicSetMode), [_objectUnderCursor, _mode]] call CBA_fnc_serverEvent;
+		private _modeName = ["Full Heal", "Full Treatment"] select (_mode isEqualTo 1);
+		[objNull, format ["BASE MEDIC: %1", _modeName]] call BIS_fnc_showCuratorFeedbackMessage;
+	},
+	{},
+	_objectUnderCursor
+] call zen_dialog_fnc_create;

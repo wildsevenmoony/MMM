@@ -2,7 +2,7 @@
 
 /*
  * Author: Moony
- * Applies animation module compatibility and registers client-side MHQ respawn cleanup.
+ * Applies animation compatibility and registers Base Medic and MHQ runtime handlers.
  */
 
 if (!is3DEN && {isClass (configFile >> "CfgPatches" >> "WBK_Civies")}) then {
@@ -19,6 +19,17 @@ if (!is3DEN && {isClass (configFile >> "CfgPatches" >> "WBK_Civies")}) then {
             };
         } forEach synchronizedObjects _x;
     } forEach _animationModules;
+};
+
+[QGVAR(baseMedicTreatPatient), EFUNC(modules,baseMedicTreatLocal)] call CBA_fnc_addEventHandler;
+
+if (isServer) then {
+    [QGVAR(baseMedicSetMode), {
+        params [["_medic", objNull, [objNull]], ["_mode", 0, [0]]];
+        if (alive _medic && {_medic isKindOf "CAManBase"} && {_mode in [0, 1]}) then {
+            [_medic, "Heal me", "Heal everyone", "true", _mode] call EFUNC(modules,baseMedic);
+        };
+    }] call CBA_fnc_addEventHandler;
 };
 
 if (!hasInterface) exitWith {};

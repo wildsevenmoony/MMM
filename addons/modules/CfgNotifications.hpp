@@ -59,4 +59,10 @@ class CfgNotifications
 		duration = 5; // How many seconds will the notification be displayed
 		priority = 7; // Priority; higher number = more important; tasks in queue are selected by priority
 	};
+
+	class mmm_notification_treated: mmm_notification_healed
+	{
+		title = "Base Medic: Full Treatment";
+		description = "%1";
+	};
 };

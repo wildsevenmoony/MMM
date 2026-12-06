@@ -30,6 +30,7 @@ class CfgFunctions
 			class aceDamageLocal{};
 			class baseMedic{};
 			class baseMedicInit{};
+			class baseMedicTreatLocal{};
 		};
 		class MHQ
 		{

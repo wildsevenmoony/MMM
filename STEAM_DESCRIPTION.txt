@@ -9,7 +9,7 @@ It adds a collection of practical Eden and Zeus modules for faster mission setup
 [*] Eden modules for mission setup
 [*] Zeus modules with ZEN integration
 [*] Apply configurable ACE medical damage to units
-[*] Add base medic healing actions to synced objects
+[*] Add Base Medic actions to synced targets: Full Heal (default) or Full Treatment for wounds and fractures, with optional KAT support. Reapply the Zeus module to change the mode.
 [*] Turn individual AI or whole groups stationary
 [*] Apply ambient animations, switchMove, and playMove animations
 [*] Prevent Simple Civilian Behaviour from overriding synced animation units

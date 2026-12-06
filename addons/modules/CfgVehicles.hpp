@@ -956,12 +956,26 @@ class CfgVehicles
 
 		class Attributes: AttributesBase
 		{
+			class GVAR(baseMedicTreatmentMode): Combo
+			{
+				property = QGVAR(baseMedicTreatmentMode);
+				displayName = "Treatment Mode";
+				tooltip = "Full Heal restores the patient completely. Full Treatment treats wounds and fractures without resetting vitals or waking the patient.";
+				typeName = "NUMBER";
+				defaultValue = "0";
+				expression = "_this setVariable ['%s', _value];";
+				class Values
+				{
+					class FullHeal {name = "Full Heal"; value = 0;};
+					class FullTreatment {name = "Full Treatment"; value = 1;};
+				};
+			};
 			class ModuleDescription: ModuleDescription{};
 		};
 
 		class ModuleDescription: ModuleDescription
 		{
-			description = "Adds an ACE healing action to every synchronised object.";
+			description = "Adds Base Medic scroll-wheel actions to synced targets. Choose Full Heal or Full Treatment without a medical reset.";
 			sync[] = {"LocationArea_F"};
 
 			class LocationArea_F
@@ -971,7 +985,7 @@ class CfgVehicles
 				direction = 0;
 				optional = 0;
 				duplicate = 0;
-				synced[] = {"AnyStaticObject", "AnyVehicle"};
+				synced[] = {"AnyStaticObject", "AnyVehicle", "AnyAI"};
 			};
 		};
 	};

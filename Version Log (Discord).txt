@@ -1,6 +1,6 @@
 # **Moony's Magnificent Modules** - Update DD.MM.YYYY
 -# [Mod Page](https://steamcommunity.com/sharedfiles/filedetails/?id=3455903038)
--# Version 1.6.2.0
+-# Version 1.6.2.2
 ## Added
 - ACE Arsenal module for Eden and Zeus
 - Optional scroll-wheel action for ACE Arsenal objects
@@ -11,6 +11,7 @@
 - Module to add MMA Zeus self-action eligibility when MMA is loaded
 - MMA gear randomization preset support in randomization modules
 - ZEN Intel Eden module that mirrors Zeus Enhanced's intel behavior for preplaced objects
+- Base Medic Full Treatment mode treats wounds, ACE and KAT fractures, and KAT chest injuries without resetting vitals; Zeus can switch existing medics between modes
 ## Removed
 - MMM-owned infection Zeus helper modules; infection Zeus tools are now provided directly by MMA
 ## Changed

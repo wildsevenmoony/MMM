@@ -17,9 +17,13 @@
 
 params [
     ["_logic", objNull, [objNull]],
-	["_objs", [], [[]]]
+	["_objs", [], [[]]],
+	["_activated", true, [false]]
 ];
 
+if (!_activated) exitWith {};
+
+private _mode = _logic getVariable [QGVAR(baseMedicTreatmentMode), 0];
 {
-	[_x] call EFUNC(modules,baseMedic);
+	[_x, "Heal me", "Heal everyone", "true", _mode] call EFUNC(modules,baseMedic);
 } forEach _objs;
